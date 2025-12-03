@@ -1,0 +1,5 @@
+{
+  "name": "QRGen AI Studio",
+  "description": "Crie QR Codes personalizados em alta resolução (1080x1080) com títulos em caixa alta. Inclui assistente de IA para geração de títulos criativos.",
+  "requestFramePermissions": []
+}
